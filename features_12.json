@@ -1,0 +1,14 @@
+[
+  "BG",
+  "PBG",
+  "MINBG",
+  "MAXBG",
+  "CV",
+  "NHypo",
+  "NHyper",
+  "RAID",
+  "Caloric",
+  "Age",
+  "hour_of_day",
+  "time_since_previous_BG_hours"
+]
